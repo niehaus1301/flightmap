@@ -174,11 +174,11 @@
       "from": "KRK",
       "to": "DUS",
       "distance": 576,
-      "departureTime": "14:05",
-      "arrivalTime": "15:45",
+      "departureTime": "14:30",
+      "arrivalTime": "16:15",
       "airline": "EWG",
       "aircraft": "A319",
-      "registration": null,
+      "registration": "9H-EUU",
       "track": null,
       "trackSource": "none"
     },
@@ -191,8 +191,8 @@
       "departureTime": "15:30",
       "arrivalTime": "16:55",
       "airline": "DLH",
-      "aircraft": null,
-      "registration": null,
+      "aircraft": "A320",
+      "registration": "D-AIWA",
       "track": [
         [
           11.79353,
@@ -766,8 +766,8 @@
       "departureTime": "13:00",
       "arrivalTime": "14:05",
       "airline": "DLH",
-      "aircraft": "A19N",
-      "registration": null,
+      "aircraft": "A319",
+      "registration": "D-AIBG",
       "track": [
         [
           7.69135,
